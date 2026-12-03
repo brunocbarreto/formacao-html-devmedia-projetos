@@ -1,0 +1,148 @@
+* {
+	margin: 0;
+	font-family: monospace;
+	box-sizing: border-box;
+}
+
+.limitar-secao {	
+	max-width: 1024px;
+	margin: 0 auto;
+}
+
+.topo {
+	background-color: #040206;
+	border-bottom: 1px solid #302136;
+	text-align: center;
+	padding: 20px 0px;
+	height: 74px;
+}
+
+.topo a {
+	color: #fff;
+	font-size: 28px;
+	margin: 0px 35px;
+	text-decoration: none;
+}
+
+.banner {
+	background-image: url('imagens/banner.jpg');
+	height: calc(100vh - 74px);
+	background-position: top 12% center;
+	background-size: cover;
+}
+
+.secao-sinopse, 
+.secao-canais, 
+.secao-temporadas,
+.secao-imagens {
+	padding: 50px 20px;
+}
+
+.secao-canais,
+.secao-imagens,
+.rodape {
+	background-color: #302136;
+	color: #fff;
+}
+
+.img-plataformas {
+	display: block;
+	width: 80%;
+	margin: 0 auto 50px;
+	border: 1px solid #fff;
+	box-shadow: 0px 0px 10px 3px #ffffff ;
+}
+
+.secao-sinopse h1 {
+	font-size: 36px;
+	text-align: center;
+}
+
+.secao-sinopse h2 {
+	margin: 30px 0 50px;
+	font-size: 28px;
+	text-align: center;
+}
+
+.secao-canais h2,
+.secao-temporadas h2,
+.secao-imagens h2
+ {
+	text-align: center;
+	margin: 0px 0 50px;
+	font-size: 28px;
+}
+
+.limitar-secao p {
+	font-size: 20px;
+	line-height: 40px;
+	margin: 12px 0;
+}
+
+.container {
+	padding: 20px;
+	min-height: 160px;
+	background: #f0f0f0;
+	margin-bottom: 40px;
+	border-radius: 5px;
+	box-shadow: 0px 0px 10px 3px #cac4c4 ;
+}
+
+.container h3 {
+	text-align: left;
+	font-size: 20px;
+	margin-bottom: 10px;
+}
+
+.container p {
+	text-align: left;
+	font-size: 16px;
+	line-height: 30px;
+}
+
+.galeria {
+	white-space: nowrap;
+	overflow: auto;
+	margin-bottom: 20px;
+}
+
+.galeria img {
+	width: 320px;
+	min-height: 220px;
+	margin: 25px 20px;
+	box-shadow: 0px 0px 10px 3px #ffffff;
+}
+
+span, a {
+	font-size: 20px;
+}
+
+.rodape {
+	padding: 40px 0px;
+	text-align: center;
+	font-size: 16px;
+	box-shadow: 0px 10px 20px 5px #ffffff;
+}
+
+::-webkit-scrollbar {
+	width: 15px;
+	height: 10px;
+}
+
+::-webkit-scrollbar-track {
+	border-radius: 10px;
+	background-color: #f4f4f4;
+}
+
+::-webkit-scrollbar-track:hover {
+	background-color: #b8c0c2;
+}
+
+::-webkit-scrollbar-thumb {
+	border-radius: 10px;
+	background-color: #888888;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background-color: #555555;
+}
