@@ -1,7 +1,7 @@
 # Projetos da Formação HTML da DevMedia
 Repositório com os projetos da formação DevMedia implementados por mim.
 
-# Links das páginas do projeto:
+# Links para as páginas do projeto:
 1 - <a href="https://hbo-max-ruddy.vercel.app/" target="_blank" rel="noopener noreferrer">HBO MAX</a>
 
 2 - <a href="https://jogo-2023.vercel.app/" target="_blank" rel="noopener noreferrer">Jogo 2023</a>
