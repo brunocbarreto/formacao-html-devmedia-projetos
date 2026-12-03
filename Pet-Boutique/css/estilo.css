@@ -1,0 +1,214 @@
+	/* Geral */
+
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+		font-family: sans-serif;
+		text-decoration: none;
+	} 
+
+	.container {
+		margin: 0 auto;
+		color: #3c184e;
+		padding: 120px 80px; 
+	    
+	}
+
+	.limitar-secao {	
+		max-width: 1024px;
+		margin: 0 auto;
+	}
+
+	/* Seção Banner */
+
+	.container-banner {
+		padding: 15vh 80px 18vh;
+	}
+
+	.secao-banner {
+		background-image: url('../img/banner-topo.jpg');
+		height: auto;
+		width: 100vw;
+		background-position: center;
+		background-size: cover;
+	}
+
+	.slogan {
+		margin: 0;
+		font-size: 14px;
+		text-align: center;
+	}
+
+	.logo {
+		max-width: 250px;
+		color: #3c184e;
+	}
+
+	.logo-title {
+		font-size: 35px;
+		margin: 0 0 5px;
+	}
+
+	.logo-title img {
+		width: 30px;
+		margin-right: 5px;	
+	}
+
+	.caixa {
+		background-color: #ffffffc4;
+		padding: 65px;
+		margin-top: 18vh;
+		border-radius: 5px;
+		box-shadow: 0px 8px 32px #1f26875e ;
+	}
+
+	.caixa h1 {
+		color: #3c184e;
+		text-align: center;
+		font-size: 60px;
+		font-weight: 800;
+		padding-bottom: 40px;
+	}
+
+	.caixa a {
+		width: 200px;
+		background-color: #3c184e;
+		color: #ffffff;
+		text-align: center;
+		font-size: 20px;
+		padding: 10px 25px;
+		border-radius: 10px;
+	}
+
+	.caixa p {
+		text-align: center;
+	}
+
+	.caixa img {
+		width: 20px;
+	}
+
+	/* Seção Serviços */
+
+	.secao-servicos h3 {
+		margin: 0;
+		font-size: 36px;
+		text-align: center;
+		padding-bottom: 45px;
+	}
+
+	ul {
+		max-width: 800px;
+		list-style-type: square;
+		margin: 0 auto 50px;
+	}
+
+	ul li {
+		font-size: 20px;
+		margin: 0 0 20px;
+	}
+
+	ul span {
+		font-weight: 700;
+		font-style: italic;
+	}
+
+	.container-galeria {
+		max-width: 800px;
+		margin: 0 auto;
+	}
+
+	.container-galeria img {
+		border-radius: 5px;
+		box-shadow: 3px 6px 10px 6px #0000005c;
+	}
+
+	/* Seção Marcas */
+
+	.marcas {
+		width: 100vw;
+		text-align: center;
+	}
+
+	.marcas h3 {
+		font-size: 36px;
+		margin: 0 0 45px;
+	}
+
+	.sub-container-marcas {
+		max-width: 800px;
+		margin: 0 auto;
+	}
+
+	.sub-container-marcas img {
+		width: 148px;
+		height: 148px;
+		margin: 0 15px;
+	}
+
+	/* Seção Faixas */
+
+	.faixa {
+		background-color: #3c184e;
+	}
+
+	.faixa p {
+		max-width: 800px;
+		margin: 0 auto 50px;
+		font-size: 40px;
+		color: #fff;
+		text-align: center;
+	}
+
+	.faixa span {
+		font-weight: 700;
+		font-style: italic;
+	}
+
+	.icone-central {
+		margin: 0 20px;
+	}
+
+	.redes-sociais {
+		text-align: center;
+	}
+
+	.redes-sociais img {
+		width: 50px;
+		height: 50px;
+	}
+
+	/* Seção Mapas */
+
+	.mapa {
+		width: 100vw;
+		text-align: center;
+		color: #3c184e;
+	}
+
+	.mapa h3 {
+		font-size: 36px;
+		margin: 0 0 45px;
+	}
+
+	.mapa p {
+		font-size: 20px;
+		margin: 0 0 45px;
+	}
+
+	.mapa iframe {
+		width: 800px;
+		height: 450px;
+	}
+
+	/* Seção Rodapé */
+
+	.rodape {
+		width: 100vw;
+		background-color: #3c184e;
+		color: #fff;
+		font-size: 12px;
+		text-align: center;
+		padding: 10px 0;
+	}
