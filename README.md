@@ -9,3 +9,5 @@ Repositório com os projetos da formação DevMedia implementados por mim.
 3 - <a href="https://superman-e-lois-theta.vercel.app/" target="_blank" rel="noopener noreferrer">Superman e Lois</a>
 
 4 - <a href="https://pet-boutique-black.vercel.app/" target="_blank" rel="noopener noreferrer">Pet Boutique</a>
+
+5 - <a href="https://coffee-house-sooty.vercel.app/" target="_blank" rel="noopener noreferrer">Coffee House</a>
