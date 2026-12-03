@@ -2,4 +2,4 @@
 Repositório com os projetos da formação DevMedia implementados por mim.
 
 # Links das páginas do projeto:
-1 - [HBO MAX](https://hbo-max-ruddy.vercel.app/)
+1 - <a href="https://hbo-max-ruddy.vercel.app/" target="_blank" rel="noopener noreferrer">HBO MAX</a>
