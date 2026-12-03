@@ -1,0 +1,187 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Poppins', sans-serif;
+	text-decoration: none;
+}
+
+.limitar-secao {
+	max-width: 1024px;
+	margin: 0 auto;
+}
+
+/* Seção Topo */
+
+.secao-topo {
+	height: 150px;
+	padding: 35px 0px;
+	text-align: center;
+	background-color: #2f86d6;
+}
+
+.container-topo {
+	position: relative;
+	display: flex;
+  	align-items: center;
+}
+
+.logo-topo {
+	display: flex;
+}
+
+.logo-topo img {
+	width: 80px;
+}
+
+.slogan {
+	text-align: left;
+	padding-left: 10px;
+}
+
+.slogan h1 {
+	font-size: 32px;
+}
+
+.slogan p {
+	font-size: 16px;
+	color: #ffffff;
+}
+
+.menu {
+	position: absolute;
+	right: 0;
+	display: flex;
+	gap: 20px;
+}
+
+.menu a {
+	color: #ffffff;
+	font-weight: bold;
+	transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.menu a:hover {
+	color: #000000;
+}
+
+/* Seção Preços  */
+
+.secao-precos {
+	padding: 100px 0px;
+	margin: 0 auto;
+	background-color: #ffffff;
+}
+
+.secao-precos h2 {
+	font-size: 28px;
+}
+
+.container-precos {
+	text-align: center;
+}
+
+table {
+    background-color: #fff;
+}
+
+td {
+	border-right: 1px solid #f1f3f7;
+	border-bottom: 1px solid #f1f3f7;
+}
+
+th:nth-child(n+2), td:first-child {
+   background-color: #f1f3f7;
+}
+
+td:first-child {
+	width: 24%;
+	text-align: left;
+	font-weight: 500;
+}
+
+th:nth-child(n+2), td:nth-child(n+2) {
+	width: 19%;
+}
+
+th p {
+	font-size: 11px;
+	color: #a89f9f;
+	text-align: center;
+}
+
+tr th {
+	padding: 20px;
+}
+
+tr td {
+	padding: 12px 30px;
+	text-align: center;
+	font-size: 11px;
+}
+
+.bolinha {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-color: #2f86d6; 
+    border-radius: 50%;
+  }
+
+/* Seção Rodapé */
+
+.secao-rodape {
+	position: relative;
+	padding: 100px 0px;
+	text-align: center;
+	background-color: #2f86d6;
+}
+
+.container-rodape {
+  justify-items: center;
+}
+
+.logo-rodape {
+	display: flex;
+	width: 320px;
+	padding-bottom: 20px;
+}
+
+.logo-rodape img {
+	width: 80px;
+}
+
+.slogan {
+	text-align: left;
+	padding-left: 10px;
+}
+
+.slogan h1 {
+	color: #000000;
+	font-size: 32px;
+}
+
+.slogan p {
+	font-size: 16px;
+	color: #ffffff;
+}
+
+.texto-4 {
+	font-weight: 600;
+	font-size: 16px;
+	color: #ffffff;
+	line-height: 40px;
+}
+
+.final-rodape {
+	width: 100%;
+	padding: 20px 0px;
+	position: absolute;
+	bottom: -60px;
+	font-size: 16px;
+	background-color: #ffffff;
+}
+
+.final-rodape span {
+	color: #2f86d6;
+}

@@ -1,0 +1,354 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Poppins', sans-serif;
+	text-decoration: none;
+}
+
+.limitar-secao {
+	max-width: 1024px;
+	margin: 0 auto;
+}
+
+/* Seção Topo */
+
+.secao-topo {
+	height: 150px;
+	padding: 35px 0px;
+	text-align: center;
+	background-color: #fff;
+}
+
+.container-topo {
+	position: relative;
+	display: flex;
+  align-items: center;
+}
+
+.logo-topo {
+	display: flex;
+}
+
+.logo-topo img {
+	width: 80px;
+}
+
+.slogan {
+	text-align: left;
+	padding-left: 10px;
+}
+
+.slogan h1 {
+	font-size: 32px;
+}
+
+.slogan p {
+	font-size: 16px;
+	color: #2f86d6;
+}
+
+.menu {
+	position: absolute;
+	right: 0;
+	display: flex;
+	gap: 20px;
+}
+
+.menu a {
+	color: #233032;
+	font-weight: bold;
+	transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.menu a:hover {
+	color: #2f86d6;
+}
+
+/* Seção Banner */
+
+.secao-banner {
+	padding: 180px 0px;
+	background-color: #2f86d6;
+}
+
+.container-banner {
+	display: flex;
+  	align-items: center;
+}
+
+.container-banner img {
+	width: 50%;
+}
+
+.texto {
+	width: 470px;
+	color: #fff;
+	padding-right: 10px;
+}
+
+.texto h2 {
+	padding: 20px 0px;
+	font-size: 28px;
+	color: #fff;
+}
+
+.texto p {
+	font-size: 16px;
+	color: #fff;
+}
+
+/* Primeiro anúncio */
+
+.primeiro-anuncio {
+	background-color: #233032;
+	padding: 40px 0px;
+}
+
+.container-anuncio {
+	position: relative;
+	display: flex;
+  	align-items: center;
+}
+
+.texto-2 {
+	color: #fff;
+	width: 600px;
+}
+
+.texto-2 h2 {
+	font-size: 24px;
+	padding-bottom: 5px;
+}
+
+.texto-2 p {
+	font-size: 16px;
+}
+
+.container-anuncio a {
+	border-radius: 5px;
+	padding: 20px 20px 20px 50px;
+	position: absolute;
+	right: 0;
+	font-size: 18px;
+	font-weight: bold;
+	color: #fff;
+	background-color: #2f86d6;
+	background-image: url('../assets/icone-foguete.png');
+	background-repeat: no-repeat;
+	background-position: left 20px center; 
+	background-size: 20px 20px;
+}
+
+/* Seção Informações */
+
+.secao-informacoes {
+	padding: 100px 0px;
+	text-align: center;
+}
+
+.secao-informacoes h2 {
+	width: 900px;
+	margin: 0 auto;
+	padding-bottom: 50px;
+	font-size: 32px;
+}
+
+.secao-informacoes span {
+	color: #2f86d6;
+}
+
+.container-informacoes {
+	display: flex;
+	gap: 5px;
+}
+
+.container-informacoes h4 {
+	padding: 20px 0px;
+	font-size: 18px;
+}
+
+.container-informacoes p {
+	font-size: 16px;
+}
+
+.bloco-informacoes {
+	width: 33%;
+}
+
+.bloco-informacoes img {
+	width: 100px;
+}
+
+/* Seção Planos  */
+
+.secao-planos {
+	padding: 100px 0px;
+	margin: 0 auto;
+	background-color: #f1f3f7;
+}
+
+.secao-planos img {
+	width: 120px;
+}
+
+.secao-planos small {
+	font-size: 13px;
+	color: #a89f9f;
+	text-align: center;
+}
+
+.secao-planos h2 {
+	padding-bottom: 60px;
+	font-size: 32px;
+}
+
+.container-planos {
+	text-align: center;
+}
+
+.container-planos h2 span {
+	color: #2f86d6;
+}
+
+table {
+	border-collapse: collapse; 
+    border-spacing: 0;
+    box-shadow: 0 0 30px 12px #2f86d6;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+tbody tr:nth-child(even) {
+
+}
+
+
+tbody tr:nth-child(odd) {
+    background-color: #f6f6f6;
+}
+
+th, td {
+	border-right: 2px solid #f1f3f7;
+	width: 25%;
+}
+
+th:last-child, td:last-child {
+  border-right: none;
+}
+
+tr th {
+	padding: 20px;
+}
+
+tr td {
+	padding: 15px 40px;
+	text-align: center;
+	font-size: 16px;
+}
+
+th h4 {
+	padding: 20px;
+	font-size: 18px;
+	color: #000000;
+}
+
+/* Segundo anúncio */
+
+.segundo-anuncio {
+	background-color: #2f86d6;
+	padding: 40px 0px;
+}
+
+.container-anuncio-2 {
+	position: relative;
+	display: flex;
+  	align-items: center;
+}
+
+.texto-3 {
+	color: #fff;
+	width: 600px;
+}
+
+.texto-3 h2 {
+	font-size: 24px;
+	line-height: 36px;
+}
+
+.texto-3 p {
+	font-size: 16px;
+}
+
+.container-anuncio-2 a {
+	border-radius: 5px;
+	padding: 20px 20px 20px 50px;
+	position: absolute;
+	right: 0;
+	font-size: 18px;
+	font-weight: bold;
+	color: #fff;
+	background-color: #233032;
+	background-image: url('../assets/icone-foguete.png');
+	background-repeat: no-repeat;
+	background-position: left 20px center; 
+	background-size: 20px 20px; 
+}
+
+/* Seção Rodapé */
+
+.secao-rodape {
+	position: relative;
+	padding: 100px 0px;
+	text-align: center;
+	background-color: #fff;
+}
+
+.container-rodape {
+  justify-items: center;
+}
+
+.logo-rodape {
+	display: flex;
+	width: 320px;
+	padding-bottom: 60px;
+}
+
+.logo-rodape img {
+	width: 80px;
+}
+
+.slogan {
+	text-align: left;
+	padding-left: 10px;
+}
+
+.slogan h1 {
+	color: #000000;
+	font-size: 32px;
+}
+
+.slogan p {
+	font-size: 16px;
+	color: #2f86d6;
+}
+
+.texto-4 {
+	font-weight: 600;
+	font-size: 16px;
+	color: #000000;
+	line-height: 40px;
+}
+
+.final-rodape {
+	width: 100%;
+	padding: 20px 0px;
+	position: absolute;
+	bottom: -60px;
+	font-size: 16px;
+	background-color: #f1f3f7;
+}
+
+.final-rodape span {
+	color: #2f86d6;
+}
