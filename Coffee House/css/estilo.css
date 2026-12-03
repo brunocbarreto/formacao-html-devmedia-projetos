@@ -1,0 +1,297 @@
+/* Geral */
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Lato', sans-serif;
+	text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Seção Topo */
+
+.topo {
+	height: 100px;
+	width: 100%;
+	top: 0;
+	background-color: #604829;
+	position: fixed;
+	z-index: 9;
+}
+
+.container: {
+	position: relative;
+}
+
+.menu-topo {
+	position: absolute;
+	right: 15%;
+	top: 35%;
+
+}
+
+.menu-topo a {
+	font-family: 'Oswald', sans-serif;
+	font-size: 18px;
+	color: #c4a47c;
+	text-shadow: 3px 3px 2px #000000;
+}
+
+#item-central {
+	margin: 0 20px;
+}
+
+.container img {
+	position: absolute;
+	height: 100px;
+	left: 15%;
+}
+
+/* Seção Banner */
+
+.secao-banner {
+	height: 100vh;
+	margin-top: 100px;
+	background-image: url('../assets/parallax-imagem1.png');
+	text-align: center;
+	background-position: top 20% center;
+	background-attachment: fixed;
+	position: relative;
+	z-index: 1;
+}
+
+.secao-banner h1 {
+	color: #fff;
+	font-family: 'Fraunces', serif;
+	font-size: 100px;
+	top: 45%;
+	left: 0;
+	right: 0;
+	position: absolute;
+}
+
+/* Seção Informações */
+
+#informacoes {
+  scroll-margin-top: 100px; 
+}
+
+.informacoes {
+	padding: 80px 0;
+}
+
+.informacoes h2 {
+	color: #c4a47c;
+	font-family: 'Oswald', sans-serif;
+	font-size: 18px;
+	padding-bottom: 30px;
+	text-align: center;
+}
+
+.informacoes p {
+	color: #666;
+	font-size: 16px;
+	max-width: 1024px;
+	line-height: 34px;
+	letter-spacing: 1px;
+	padding: 0px 20px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+.parallax {
+	width: 100vw;
+	display: flex;
+  	justify-content: center;
+  	position: relative;
+  	height: 50vh;
+}
+
+#parallax-1, #parallax-2 {
+	background-attachment: fixed;
+	background-position: center;
+	background-size: cover;
+}
+
+#parallax-1 {
+	background-image: url('../assets/parallax-imagem2.jpg');
+}
+
+#parallax-2 {
+	background-image: url('../assets/parallax-imagem3.jpg');
+}
+
+.parallax h3 {
+	color: #fff;
+	background-color: #604829;
+	font-family: 'Fraunces', serif;
+	font-size: 24px;
+	font-style: italic;
+	top: 45%;
+	left: 0;
+	right: 0;
+	padding: 10px;
+	width: 500px;
+	margin: 0 auto;
+	text-align: center;
+	position: absolute;
+}
+
+/* Seção Contatos */
+
+#contatos {
+  scroll-margin-top: 50px; 
+}
+
+.secao-contatos {
+	height: 100vh;
+	background-image: url('../assets/parallax-imagem4.png');
+	background-attachment: fixed;
+	position: relative;
+}
+
+.secao-contatos h2 {
+	font-family: 'Oswald', sans-serif;
+	font-size: 24px;
+	background-color: #604829;
+	color: #fff;
+	width: 500px;
+	padding: 10px;
+	margin: 0 auto;
+	text-align: center;
+	position: absolute;
+	top: 10%;
+	left: 0;
+	right: 0;
+}
+
+.secao-contatos iframe {
+	margin: 0 auto;
+	top: 23%;
+	left: 0;
+	right: 0;
+	position: absolute;
+}
+
+.box-contatos {
+	width: 500px;
+	margin: 0 auto;
+	position: absolute;
+	bottom: 8%;
+	left: 0;
+	right: 0;
+}
+
+.box-contatos p {
+	padding: 10px;
+	font-family: 'Oswald', sans-serif;
+	font-size: 16px;
+	background-color: #604829;
+	color: #fff;
+	text-align: center;
+	text-shadow: 3px 3px 2px #000000;
+}
+
+/* Seção Horários */
+
+.secao-horarios {
+	height: 85vh;
+	background-image: url('../assets/cafeteria.jpg');
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: top 30% center;
+	position: relative;
+}
+
+.secao-horarios h2 {
+	color: #fff;
+	font-family: 'Oswald', sans-serif;
+	font-size: 18px;
+	top: 20%;
+	right: 0;
+	left: 0;
+	margin: 0 auto;
+	text-align: center;
+	position: absolute;
+}
+
+.lista-da-secao {
+	width: 768px;
+	color: #acacac;
+	font-family: 'Oswald', sans-serif;
+	font-size: 16px;
+	position: absolute;
+	bottom: 20%;
+	right: 0;
+	left: 0;
+	margin: 0 auto;
+	list-style-type: none; 
+  padding: 0;             
+}
+
+.lista-da-secao li {
+	position: relative;
+	margin: 20px 0;
+}
+
+.borda-lista {
+	position: absolute;
+	border-bottom: 1px solid #acacac;
+	width: 70%;
+	top: 50%;
+	right: 0;
+	left: 0;
+	margin: 0 auto;
+}
+
+.lista-da-secao h3 {
+	color: #fff;
+}
+
+.lista-da-secao p {
+	position: absolute;
+	color: #fff;
+	top: 0;
+	right: 0;
+}
+
+.lista-da-secao span {
+	position: absolute;
+	color: #c4a47c;
+	top: 0;
+	right: 0;
+}
+
+/* Seção Rodapé */
+
+.secao-rodape {
+	background-color: #000000;
+	color: #fff;
+	font-size: 16px;
+	text-align: center;
+	padding: 20px 0px;
+	position: relative;
+}
+
+.secao-rodape span {
+	color: #c4a47c;
+}
+
+.secao-rodape img {
+	width: 60px;
+	height: 60px;
+	position: absolute;
+	bottom: 60px;
+	right: 50px;
+	background-color: #c4a47c;
+	border-radius: 5px;
+}
+
+.p-espaco {
+	margin-top: 10px;
+}
