@@ -2,6 +2,8 @@
 Repositório com os projetos da formação DevMedia implementados por mim.
 
 # Links das páginas do projeto:
-1 - [HBO MAX](https://hbo-max-ruddy.vercel.app/)
+1 - <a href="https://hbo-max-ruddy.vercel.app/" target="_blank" rel="noopener noreferrer">HBO MAX</a>
 
-2 - [Jogo 2023](https://jogo-2023.vercel.app/)
+2 - <a href="https://jogo-2023.vercel.app/" target="_blank" rel="noopener noreferrer">Jogo 2023</a>
+
+3 - <a href="https://superman-e-lois-theta.vercel.app/" target="_blank" rel="noopener noreferrer">Superman e Lois</a>
